@@ -14,5 +14,4 @@ The careers page of each company in part two, and how many listings its job boar
 4. **Basecamp Research**. Trained an AI on DNA from a million newly found species, and it designs antibiotics. 10 listings, 4 naming London, including a fellowship and one general application.\
    [jobs.ashbyhq.com/basecamp-research](https://jobs.ashbyhq.com/basecamp-research)
 
-
 Good luck with the applications.
